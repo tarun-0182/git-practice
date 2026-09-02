@@ -1,0 +1,247 @@
+<!doctype html>
+<html lan="eng" style="scroll-behavior:smooth;">
+    <head>
+        <title>Student Details</title>
+    </head>
+    <body style="background-color:rgb(216, 167, 203);font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">
+        <span id="top"></span>
+        <a href="#bottom" style="margin-left: 1375px;">Go To Bottom</a>
+        <form>
+        <h1>Student-Details</h1>
+        <table>
+            <tr>
+                <td><u><b><h3>Personal</b></h3><u></td>
+                </tr>
+                <tr>
+                    <td style="padding-right:50px; padding-bottom:10px;"><lable for="a">First Name:</label></td>
+                        <td style="padding-bottom:10px"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="a" placeholder="First Name" autofocus></td>
+                    </tr>
+                        <tr>
+                            <td style="padding-bottom:10px;"><lable for="b">Last Name:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="b" placeholder="Last Name" autofocus></td>
+                    </tr>
+                    <tr>
+                        <td style="padding-bottom:10px;"><lable for="c">Father's Name:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="c"placeholder="Father's Name" autofocus></td>
+                    </tr>
+                        <tr>
+                            <td style="padding-bottom:10px;"><lable for="d">Mother's Name:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="d"placeholder="Mother's Name" autofocus></td>
+                    </tr>
+                    <tr>
+                            <td style="padding-bottom:10px;"><lable for="e">DOB:</label></td>
+                        <td style="padding-bottom:10px;"><input type="date" required id="e"></td>
+                    </tr>
+                    <tr>
+                        <td style="padding-bottom:10px;"><label>Gender:</td>
+                            <td style="padding-bottom:10px;">
+                            <input type="radio" name="hii"> <label>&nbsp;Male</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="hii"><label>&nbsp;Female</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="hii"><label>&nbsp;Others</label></td>
+                            </tr>
+                            <tr>
+                                <td style="padding-bottom:10px;"><label>Blood Group:</label>
+                                    <td style="padding-bottom:10px;">
+                                        <input type="text" list="choose your blood group">
+                                        <datalist id="choose your blood group">  
+                                        <option Value="O+"></option>
+                                        <option Value="A+"></option>
+                                        <option Value="B+"></option>
+                                        <option Value="C+"></option>
+                                        <option Value="E+"></option>
+                                        <option Value="F+"></option>
+                                        </datalist>
+                                    </table>
+                                    <hr>
+                                    <table>
+                                    <tr>
+                                        <td><u><b><h3>Contact</h3></b></u></td></tr>
+                                            <tr>
+                                                <td style="padding-right:60px;padding-bottom:10px;"><label>Mobile no:</label></td>
+                                                    <td style="padding-bottom:10px;"><input type="tel" required title="Only numbers are allowed" placeholder="Enter 10 Digits" maxlength="10"></td>
+                                                </tr>
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>Mail id:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> <input type="email" required placeholder="Enter Email"></td>
+                                                </tr>
+
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>Address:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> <input type="text" required placeholder="House No ,Street Name" title="enter address"></td>
+                                                </tr>
+                                                
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>Line 1:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> <input type="text" required placeholder="Line1"></td>
+                                                </tr>
+
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>Line 2:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> <input type="text" required placeholder="Line2"></td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>Country:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> 
+                                                        
+                                                <input type="text" required list="kl" placeholder="Enter Your Country">
+                                                <datalist id="kl">
+                                                 <option value="INDIA"></option>
+                                                 <option value="USA"></option>
+                                                 <option value="USSR"></option>
+                                                 <option value="SRILANKA"></option>
+                                                 <option value="CHINA"></option>
+                                                 <option value="THAILAND"></option>
+
+                                                </datalist>
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <td style="padding-bottom:10px;"><label>State:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> 
+                                                        
+                                                <input type="text" required list="kk" placeholder="Enter Your state">
+                                                <datalist id="kk">
+                                                 <option value="AP"></option>
+                                                 <option value="TN"></option>
+                                                 <option value="TS"></option>
+                                                 <option value="KL"></option>
+                                                 <option value="KA"></option>
+                                                 <option value="OD"></option>
+
+                                                </datalist>
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                <td style="padding-bottom:10px;"><label>Pin Code:</label></td>
+                                                    <td style="padding-bottom:10px;"><input type="number" required title="Only numbers are allowed" placeholder="Enter 6 Digits" maxlength="10"></td>
+                                                </tr>
+                                            </table>
+                                            <hr>
+
+
+                                            <table>
+                                                <tr><td><u><h3><b>Education</u></b></h3></td></tr>
+                                                <tr>
+                                                    <td style="padding-right:25px; padding-bottom:10px;"><label>Highest Degree:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> 
+                                                        
+                                                <input type="text" required list="mm" placeholder="Choose Your Qualification">
+                                                <datalist id="mm">
+                                                 <option value="10th"></option>
+                                                 <option value="Intermediate"></option>
+                                                 <option value="Diploma"></option>
+                                                 <option value="Engineering"></option>
+                                                 <option value="Pg"></option>
+                                                 <option value="Below 10th"></option>
+
+                                                </datalist>
+                                                    </td>
+                                                    
+                                                </tr>
+
+
+                                                <tr>
+                        <td style="padding-bottom:10px;"><label>Stream:</td>
+                            <td style="padding-bottom:10px;">
+                            <input type="radio" name="ii"> <label>&nbsp;Mech</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;Civil</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"><label>&nbsp;CS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"> <label>&nbsp;EC</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;IT</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"><label>&nbsp;EEE</label>
+                        </td>
+                            </tr>
+                             <tr>
+                            <td style="padding-bottom:10px;"><lable for="b">If Other:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="b" placeholder="" autofocus></td>
+                    </tr>
+                            
+                    
+                    <tr>
+                                                    <td style="padding-right:25px; padding-bottom:10px;"><label>YOP:</label></td>
+
+                                                    <td style="padding-bottom:10px;"> 
+                                                        
+                                                <input type="number" required list="ll" placeholder="Choose Your Year Of Passout">
+                                               <datalist id="ll">
+                                                 <option value="2026"></option>
+                                                 <option value="2025"></option>
+                                                 <option value="2024"></option>
+                                                 <option value="2023"></option>
+                                                 <option value="2022"></option>
+                                                 <option value="Below 2021"></option>
+
+                                                </datalist>
+                                                   </td>
+                                                    
+                     </tr>
+                      <tr>
+                            <td style="padding-bottom:10px;"><lable for="b">University:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="b" placeholder="Enter University" autofocus></td>
+                    </tr>
+                     <tr>
+                            <td style="padding-bottom:10px;"><lable for="b">Percentage:</label></td>
+                        <td style="padding-bottom:10px;"><input type="text" required title="Only Uppercase and lowercase letters are allowed" pattern="[a-zA-Z]+" id="b" placeholder="" autofocus maxlength="4"></td>
+                    </tr>
+                </table>
+                <hr>
+
+                <table>
+                    <tr><td><u><h3><b>Placement</u></b></h3></td></tr>
+                     <tr>
+                                                    <td style="padding-right:95px; padding-bottom:10px;" align=""><label>Skills:</label></td>
+                                                    <td style="padding-bottom:10px;">
+                            <input type="checkbox" name="ii"> <label>&nbsp;HTML</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" required name="ii"><label>&nbsp;CSS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" name="ii"><label>&nbsp;JS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br><input type="checkbox" name="ii"> <label>&nbsp;ReactJS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" required name="ii"><label>&nbsp;React Native</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" name="ii"><label>&nbsp;Tailwind.Radz</label><br><br><input type="checkbox" name="ii"> <label>&nbsp;NodeJS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" required name="ii"><label>&nbsp;ElectronJS</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" name="ii"><label>&nbsp;Redux<br><br></label>
+                        </td></tr>
+
+                        <tr>
+                        <td style="padding-bottom:10px;"><label>Domain:</td>
+                            <td style="padding-bottom:10px;">
+                            <input type="radio" name="hii"> <label>&nbsp;Devops</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="hii"><label>&nbsp;Testing</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="hii"><label>&nbsp;Dev</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="hii"><label>&nbsp;Support</label><br><br></td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding-bottom:10px"><label>Place Of Preference:</td>
+                                    <td style="padding-bottom:10px;">
+                           &nbsp;&nbsp; <input type="radio" name="ii"> <label>&nbsp;Hyderabad</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;Pune</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"><label>&nbsp;Delhi</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"> <label>&nbsp;Pan India</label><br><br>&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;Banglore</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"><label>&nbsp;Chennai</label>
+                        <br><br></td>
+                    </tr>
+                     <tr>
+                                <td style="padding-bottom:10px"><label>Expected Salary:</td>
+                                    <td style="padding-bottom:10px;">
+                           &nbsp;&nbsp; <input type="radio" name="ii"> <label>&nbsp;Less Than 3LPA</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;3-6 LPA</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"><label>&nbsp;6-10 LPA</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="ii"> <label>&nbsp;More than 10 LPA</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;<input type="radio" required name="ii"><label>&nbsp;No Expectation</label>
+                        </td>
+                    </tr>
+                </table>
+                <hr>
+                <table>
+                <tr><td></u><b><h3>Create Account</u></b></h3></td></tr>
+                <tr>
+                    <td style="padding-bottom:10px;"><label>User Name:</label></td>
+                    <td style="padding-bottom:10px;"><input type="text" required title="user name should contains only letters" placeholder="UserName" pattern[a-zA-Z]+></tr>
+                        <tr>
+                            <td style="padding-bottom:10px;"><label>Password:</label></td>
+                                <td style="padding-bottom:10px"><input type="password" required placeholder="*******"></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-bottom:10px;"><label>Re Enter:</label></td>
+                                    <td><input type="password" required title="please enter password" placeholder="*******"></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-bottom:10px;"><input type="checkbox" required>&nbsp;<label>Agree Terms & Conditions</label></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-bottom:10px"><input type="submit" value="Submit">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="Submit" Value="Reset"></td></tr>
+                                
+                                    </table>
+
+                                </form>
+                                <a href="#">Go To Top</a>
+                                <span id="bottom"></span>
+    </body>
+    </html>
